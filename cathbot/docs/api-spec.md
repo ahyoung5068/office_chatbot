@@ -9,9 +9,11 @@
 
 2026-12-19 · 로컬 1인 시연용 · v1.1 · [STEP 8-6 승인과 일정 복구](step8-delivery.md)
 
-기준 문서는 [요구사항 정의서](reference/requirements-definition.md) v0.3.1, [기능분해표](reference/function-breakdown.md) v1.1.1, [MVP 계획](reference/mvp-plan.md) v1.0.1, [초기 구조](project-structure.md) v1.2다. 이 명세가 구조 단계의 501 응답을 갱신한다.
+기준 문서는 [요구사항 정의서](reference/requirements-definition.md) v0.4, [기능분해표](reference/function-breakdown.md) v1.2, [MVP 계획](reference/mvp-plan.md) v1.1, [초기 구조](project-structure.md) v1.2다. 이 명세가 구조 단계의 501 응답을 갱신한다.
 
 ## 1. API 개요
+
+현재 8000번 계약은 아래 표를 기준으로 한다. 하단의 9개 경로 표기는 캘린더 연결·복구를 추가하기 전의 단계별 기록이다.
 
 | API 이름 | 기능 설명 | Method | Endpoint | 성공 상태 코드 | 실패 상태 코드 |
 | --- | --- | --- | --- | --- | --- |

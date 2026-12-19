@@ -1,10 +1,9 @@
 # 오피스챗봇 · 업무 API
 
-> **2026-12-19 · STEP 8-6 실계정 통합 검증 통과**　사용자가 8000번에서 가족여행 신청을 직접 승인했다. 새 메일의 Gmail 발송·본인 수신과 첨부 1개의 원본 일치, 12월 23~24일 비공개 종일 일정 1건을 확인했다. 이전 취소 일정과 구분해 대조했다. 아래 미검증 표시는 이전 기록이다. 재발송하지 않는다.
-
+[저장소 실행 안내](../README.md) · [설치 안내 PDF](../발표자료/오피스챗봇_설치실행_가이드.pdf) · [편집용 Word](../발표자료/오피스챗봇_설치실행_가이드.docx) · [발표자료 16장](../발표자료/오피스챗봇_멀티에이전트_LangGraph.pptx) · [시연 영상 56초](../발표자료/오피스챗봇_실시간시연.mp4)
 
 <!-- current-step8 -->
-2026-12-19 · **STEP 8-6 구현 및 연차 분류 수정 완료** · 백엔드 266건 + 프론트엔드 9건 = **275건 통과**. 실제 OpenAI로 승인 대기까지 확인했다. Gmail 발송 권한과 Google 캘린더 연결은 확인했다. STEP 8에서 사용자 승인 후 실제 Gmail 발송·수신 및 일정 등록 검증까지 통과했다.
+**STEP 8-6 검증 통과 (2026-12-19)**　연차 분류 수정 후 자동 검사 275건(백엔드 266건, 화면 9건)을 통과했다. 실계정 검증에서는 사용자가 8000번 화면에서 직접 승인한 뒤 Gmail 발송과 본인 수신, 첨부 1개의 원본 일치, 12월 23~24일 비공개 종일 일정 1건을 확인했다.
 
 [최신 테스트와 재실행 명령](docs/step8-results.md) · [시연 예문](docs/class-demo-8000.md) · [설계 기준](docs/reference/requirements-definition.md). 기존 설치에서 업데이트할 때는 backend 가상환경에 requirements.txt를 다시 설치해 LangGraph를 포함한다.
 
@@ -118,6 +117,7 @@ $env:GMAIL_ADAPTER = 'disabled'
 | --- | --- |
 | REPORTS_DIR / RUNTIME_DIR | cathbot 기준 기본 위치는 각각 ../saved_rule 및 backend/data/runtime이다. |
 | CONTACT_NAME / CONTACT_EMAIL / GMAIL_ACCOUNT | 고정 담당자와 지정 조회·발신 계정이다. 시연에서는 같은 Gmail 주소를 사용한다. |
+| CALENDAR_ADAPTER | Gmail과 함께 oauth로 설정해 별도 동의를 진행한다. disabled는 캘린더 연결을 끈다. |
 | GMAIL_ADAPTER / GMAIL_CLIENT_JSON | 기본 미연결. mock은 모의 수신함, oauth는 인증 후 일반 사용, oauth_readonly는 기존 인증을 이용한 조회 전용 실행이다. |
 | CALENDAR_ADAPTER | 일반 Gmail OAuth 서버에서는 기본값 oauth. 캘린더를 제외한 기존 메일 실습은 disabled로 지정한다. Gmail 조회 전용·모의 서버에서는 캘린더를 사용하지 않는다. |
 | AI_PROVIDER / AI_MODEL / AI_API_KEY | 업무 분류, 규정 검색, 신청 정보와 메일 검색 조건 추출, 메일 제목·본문 생성에 사용한다. 키는 백엔드에서만 읽는다. |

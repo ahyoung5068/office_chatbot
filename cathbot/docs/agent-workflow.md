@@ -3,6 +3,8 @@
 <!-- current-step8 -->
 ## 현재 기준 · STEP 8-6 · 2026-12-19
 
+[발표자료 5장과 8장](../../발표자료/오피스챗봇_멀티에이전트_LangGraph.pptx)에서 전체 순서와 조건 분기를 확인할 수 있다. [실제 시연 영상](../../발표자료/오피스챗봇_실시간시연.mp4)은 승인 대기에서 끝난다.
+
 8000번의 [WorkflowService](../backend/app/services/workflow.py)가 SQLite 요청 상태를 관리한다. 명확한 단일 신청은 DIRECT_LEAVE로 분류한다. 일반 요청은 Orchestrator가 모델 제안을 검증한다. 규정 요청 시 PolicyAgent를 거치고 ReportAgent가 신청 정보를 추출한다.
 
 ~~~text
@@ -20,6 +22,9 @@ LangGraph는 [인원 분기](../backend/app/services/staffing.py)에 사용한�
 [오류 수정 및 최신 검증 기록](step8-results.md) · [기능 추적표](reference/function-breakdown.md)
 
 ---
+
+<details>
+<summary>이전 단계 기록 보기 (당시의 범위와 검사 결과)</summary>
 
 ## 이전 단계 기록
 
@@ -264,3 +269,5 @@ LangGraph는 [인원 분기](../backend/app/services/staffing.py)에 사용한�
 - **STEP 6-2 실제 OpenAI 검증 통과**　[5개 시나리오](step6-2-test-results.md)에서 네 역할의 출력과 서버 검증 결과를 대조했다. 사용자 직접 승인으로 실제 Gmail을 시험했던 STEP 6-3-3과 분리해 모의 수신함을 사용하고 두 초안을 취소했다. 평가 중 모델 호출은 각 단계 1회로 제한했다.
 - **STEP 6-4 실제 통합 통과**　[본인 승인과 수신 대조](step6-4-test-results.md)를 완료했다. 8079 화면이 준비된 한 건을 다시 읽고, 명시적인 승인 후 본인에게 발송한다.
 - **STEP 7 로컬 검증 통과**　[만료 검사와 최종 결과](step7-test-results.md)에 독립 작업자의 실행 조건과 보관 기준 미정 사항을 기록했다.
+
+</details>

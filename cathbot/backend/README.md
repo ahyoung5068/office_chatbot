@@ -9,7 +9,7 @@
 
 [실제 통합 검증](../docs/step6-4-test-results.md) · [최종 회귀 및 만료 검사](../docs/step7-test-results.md)
 
-PowerShell에서 이 폴더의 `./verify-api.ps1`을 실행하면 Python 3.15.2 확인, 로컬 가상환경 준비, 개발 의존성 설치와 pytest 검사를 차례로 수행한다. 실제 Gmail은 호출하지 않는다.
+PowerShell에서 이 폴더의 `./verify-api.ps1`을 실행하면 Python 3.15.2 확인, 로컬 가상환경 준비, 개발 의존성 설치와 pytest 검사를 차례로 수행한다. 실제 Gmail은 호출하지 않는다. STEP 8 조회 전용 검사도 포함하려면 [전체 검사 명령](../docs/step8-results.md#다음-계정에서-재검사)으로 tests와 step8_tests를 함께 지정한다.
 
 기동 명령은 `./.venv/Scripts/python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000`이다. Swagger UI는 http://127.0.0.1:8000/docs 에서 확인한다.
 
