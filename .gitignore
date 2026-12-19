@@ -1,0 +1,22 @@
+# Local credentials and user data outside cathbot/
+.env
+.env.*
+!.env.example
+client_secret*.json
+credentials.json
+token.json
+*.pem
+*.key
+*.sqlite*
+*.log
+/saved_rule/
+/.vibe-frame-kit-backups/
+/.vibe-frame-kit-install.json
+/*.zip
+/*.zip.sha256
+
+/.classdeck/
+/outputs/
+/*.pptx
+/*.pdf
+/발표자료/*

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>팀 연차 조회 | 오피스챗봇</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 "Malgun Gothic",sans-serif;background:#f1f5fa;color:#142f48;word-break:keep-all}
+main,header div{width:min(1060px,92vw);margin:auto}header{background:#102d46;color:white;padding:17px 0}header div,.row,nav,form,ol{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header div,.row{justify-content:space-between}header span{color:#a3e5db;font-size:14px}
+main{padding:28px 0}h1,h2,p,ol{margin:0}h1{font-size:clamp(27px,3vw,36px);letter-spacing:-1px}h2{font-size:20px}p,small{color:#486077}section{background:white;padding:24px 28px;margin:20px 0;border:1px solid #dce5ef;border-radius:18px}nav{margin:15px 0 12px;gap:8px}button,textarea{font:inherit;color:inherit;border:1px solid #bacee1;border-radius:10px}button{padding:8px 16px;cursor:pointer;font-weight:bold;background:white}button:hover,button[aria-pressed=true]{background:#e4f5f1;color:#006858;border-color:#228c75}button:disabled{opacity:.5;cursor:wait}textarea{resize:vertical;min-height:78px;padding:12px;flex:1 1 540px;width:100%;background:#f8fafc}
+form button{background:#086957;color:white;border:none;padding:16px 26px}ol{padding:0;list-style:none;gap:5px}li{display:flex;align-items:center;flex:1;gap:9px;font-weight:bold}li:after{content:"→";margin-left:auto;padding:0 13px;color:#8298ae}li:last-child:after{display:none}li i{font:normal bold 15px/30px sans-serif;color:#44596d;background:#dde7f1;text-align:center;border-radius:50%;width:30px;height:30px}li.ok i{background:#086957;color:white}
+#status{font-size:18px;font-weight:bold;color:#086957}#status.warn{color:#994813}.scroll{overflow:auto}table{margin:18px 0 10px;width:100%;border-collapse:collapse;text-align:center;white-space:nowrap}
+th,td{padding:9px 15px;border-bottom:1px solid #e6ebf1}thead th{background:#eef3f9}th:first-child{text-align:left}td{color:#516678}.away{background:#ffeed5;color:#853e00;font-weight:bold}.me{color:#0e5eb9;background:#edf6ff}tfoot{background:#153853;color:white;font-weight:bold}tfoot td{color:white}small{font-size:14px}
+@media(max-width:700px){section{padding:16px}li{flex:1 0 42%;font-size:14px}li:after{display:none}form button{width:100%}th,td{padding:8px}nav button{padding:6px 9px;font-size:14px}main{padding:16px 0}}
+</style></head>
+<body>
+<header><div><b>오피스챗봇　 /　 STEP 8-1 ~ 8-3</b><span>LangGraph 실습　·　가상 데이터 전용</span></div></header>
+<main>
+<div class="row"><h1>우리 팀, 누가 연차일까요?</h1><p>2026년 12월 21일 ~ 24일</p></div>
+<section>
+<h2>조회 기간을 선택하세요</h2>
+<nav aria-label="시연 예문"><button data-range="21,22">21~22일</button><button data-range="23,24">23~24일</button><button data-range="21,24">나흘 전체</button><button data-range="">날짜 누락 예시</button></nav>
+<form><textarea aria-label="연차 조회 요청" maxlength="500" required rows="2"></textarea><button type="submit">팀 일정 조회</button></form>
+</section>
+<ol aria-label="LangGraph 실행 순서">
+<li data-step="plan"><i>1</i>업무 분류</li><li data-step="policy"><i>2</i>규정 확인</li><li data-step="report"><i>3</i>신청 정보 추출</li><li data-step="calendar"><i>4</i>팀 일정 조회</li>
+</ol>
+<section>
+<div class="row"><p id="status" role="status"></p><small id="source"></small></div>
+<div class="scroll"><table hidden aria-label="날짜별 팀원 연차 현황"></table></div>
+<small>신청자는 기존 연차 인원에서 제외합니다. 신청 가능 여부는 다음 수업에서 판정합니다.</small>
+</section>
+<p>수업용 JSON만 조회합니다. 실제 메일 발송이나 Google Calendar 등록은 진행하지 않습니다.</p>
+</main>
+<script>
+const input=document.querySelector("textarea"),form=document.querySelector("form"),
+table=document.querySelector("table"),notice=document.querySelector("#status"),
+source=document.querySelector("#source"),presets=[...document.querySelectorAll("nav button")];
+function reset(){
+  table.hidden=true;table.replaceChildren();source.textContent="";
+  notice.className="";notice.textContent="팀 일정 조회를 눌러 주세요.";
+  document.querySelectorAll("li").forEach(li=>li.classList.remove("ok"));
+}
+function fill(btn){
+  reset();
+  presets.forEach(p=>p.setAttribute("aria-pressed",String(p===btn)));
+  const [a,b]=btn.dataset.range.split(",");
+  input.value="AI개발팀 홍길동입니다. "+(a?"2026년 12월 "+a+"일부터 "+b+"일까지 ":"")+"연차를 신청하려고 해요. 팀원 일정을 확인해줘.";
+}
+function row(block,values){
+  const tr=block.insertRow();
+  values.forEach((v,i)=>{
+    const el=document.createElement(i===0||block.tagName==="THEAD"?"th":"td");
+    el.textContent=v;
+    if(block.tagName==="TBODY")el.className=v==="연차"?"away":v==="신청자"?"me":"";
+    tr.append(el);
+  });
+}
+function show(data){
+  document.querySelectorAll("li").forEach(li=>li.classList.toggle("ok",data.steps.includes(li.dataset.step)));
+  source.textContent=data.clauses.length?"시연 규정 "+data.clauses.join(" · "):"";
+  if(data.question){notice.className="warn";notice.textContent=data.question;return;}
+  notice.textContent=data.team+" "+data.members.length+"명　/　"+data.applicant+"님의 신청 기간";
+  row(table.createTHead(),["팀원",...data.days.map(d=>d.day.slice(5).replace("-","/"))]);
+  const body=table.createTBody();
+  for(const name of data.members){
+    row(body,[name,...data.days.map(d=>name===data.applicant?"신청자":d.absent.includes(name)?"연차":"근무")]);
+  }
+  row(table.createTFoot(),["기존 연차",...data.days.map(d=>d.absent.length+"명")]);
+  table.hidden=false;
+}
+async function run(){
+  reset();notice.textContent="팀 일정을 조회하고 있습니다.";
+  input.readOnly=true;document.querySelectorAll("button").forEach(b=>b.disabled=true);
+  try{
+    const response=await fetch("/api/team-leave",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:input.value})});
+    const data=await response.json();
+    if(response.ok)show(data);else{notice.textContent=data.message;notice.className="warn";}
+  }catch{notice.textContent="조회하지 못했습니다. 8083번 서버를 확인해 주세요.";notice.className="warn";}
+  finally{input.readOnly=false;document.querySelectorAll("button").forEach(b=>b.disabled=false);}
+}
+presets.forEach(btn=>btn.onclick=()=>{fill(btn);run();});
+input.oninput=()=>{reset();presets.forEach(p=>p.setAttribute("aria-pressed","false"));};
+form.onsubmit=e=>{e.preventDefault();run();};
+fill(presets[2]);run();
+</script></body></html>

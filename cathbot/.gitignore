@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+**/.venv/
+**/.venv-step8*/
+**/__pycache__/
+**/.pytest_cache/
+**/*.py[cod]
+**/node_modules/
+**/*.sqlite*
+backend/data/runtime/*
+!backend/data/runtime/.gitkeep
+backend/data/policies/*.private.*
+*.log
+**/client_secret*.json
+**/credentials.json
+**/token.json

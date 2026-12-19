@@ -1,0 +1,17 @@
+{
+  "is_sample": true,
+  "team": "시연팀",
+  "from_date": "2026-12-21",
+  "to_date": "2026-12-24",
+  "minimum_staff": 3,
+  "members": [
+    {"id": "s01", "name": "홍길동", "role": "과장"},
+    {"id": "s02", "name": "정수빈", "role": "팀장"},
+    {"id": "s03", "name": "오준호", "role": "대리"},
+    {"id": "s04", "name": "한지민", "role": "사원"},
+    {"id": "s05", "name": "송민재", "role": "대리"}
+  ],
+  "leave": [
+    {"member_id": "s03", "start": "2026-12-21", "end": "2026-12-21"}
+  ]
+}

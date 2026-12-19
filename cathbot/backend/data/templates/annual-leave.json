@@ -1,0 +1,44 @@
+{
+  "template_id": "annual-leave",
+  "title": "연차신청서 (시연용)",
+  "version": "demo-v1",
+  "output_format": "html",
+  "fields": [
+    {
+      "key": "employee_name",
+      "label": "성명",
+      "type": "string",
+      "required": true
+    },
+    {
+      "key": "department",
+      "label": "소속",
+      "type": "string",
+      "required": true
+    },
+    {
+      "key": "start_date",
+      "label": "시작일",
+      "type": "date",
+      "required": true
+    },
+    {
+      "key": "end_date",
+      "label": "종료일",
+      "type": "date",
+      "required": true
+    },
+    {
+      "key": "requested_days",
+      "label": "신청 일수",
+      "type": "integer",
+      "required": true
+    },
+    {
+      "key": "reason",
+      "label": "사유",
+      "type": "string",
+      "required": true
+    }
+  ]
+}

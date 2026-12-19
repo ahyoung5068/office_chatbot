@@ -1,0 +1,19 @@
+{
+  "is_sample": true,
+  "team": "AI개발팀",
+  "from_date": "2026-12-21",
+  "to_date": "2026-12-24",
+  "minimum_staff": 3,
+  "members": [
+    {"id": "t01", "name": "김철수", "role": "팀장"},
+    {"id": "t02", "name": "홍길동", "role": "과장"},
+    {"id": "t03", "name": "이영희", "role": "대리"},
+    {"id": "t04", "name": "박민수", "role": "대리"},
+    {"id": "t05", "name": "최지우", "role": "사원"}
+  ],
+  "leave": [
+    {"member_id": "t03", "start": "2026-12-21", "end": "2026-12-22"},
+    {"member_id": "t04", "start": "2026-12-21", "end": "2026-12-21"},
+    {"member_id": "t05", "start": "2026-12-23", "end": "2026-12-23"}
+  ]
+}

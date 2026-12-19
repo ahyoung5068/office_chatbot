@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1125" viewBox="0 0 2000 1125" role="img" aria-labelledby="t desc">
+<title id="t">오피스챗봇의 업무 처리 순서</title><desc id="desc">오케스트레이터가 요청을 분류하고 순서를 검증한다. 규정 질문과 메일 조회는 각각 별도로 끝난다. 복합 연차 요청은 규정 확인, 정보 보완과 신청서 저장, 메일 초안, 사용자 검토를 거친다. 승인한 경우에만 Gmail로 발송한다.</desc>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#546f87"/></marker><marker id="back" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#ba711b"/></marker></defs>
+<g font-family="Malgun Gothic, 맑은 고딕, Noto Sans CJK KR, sans-serif">
+<rect x="0" y="0" width="2000" height="1125" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="64" y="85" font-size="51" font-weight="700" text-anchor="start" fill="#122d49">오피스챗봇의 업무 처리 순서</text>
+<text x="67" y="132" font-size="26" font-weight="400" text-anchor="start" fill="#465f76">8000번 서버에서 OpenAI와 Gmail로 처리하는 세 가지 업무</text>
+<rect x="1252" y="73" width="26" height="26" rx="6" fill="#eef5ff" stroke="#b0cdf3" stroke-width="3"/>
+<text x="1291" y="96" font-size="24" font-weight="700" text-anchor="start" fill="#122d49">에이전트</text>
+<rect x="1453" y="73" width="26" height="26" rx="6" fill="#f4f7fa" stroke="#cad7e2" stroke-width="3"/>
+<text x="1492" y="96" font-size="24" font-weight="700" text-anchor="start" fill="#122d49">서버·도구</text>
+<rect x="1657" y="73" width="26" height="26" rx="6" fill="#fff5df" stroke="#e8bc79" stroke-width="3"/>
+<text x="1696" y="96" font-size="24" font-weight="700" text-anchor="start" fill="#122d49">사용자</text>
+<rect x="1828" y="73" width="26" height="26" rx="6" fill="#e5f6ef" stroke="#84c7b5" stroke-width="3"/>
+<text x="1867" y="96" font-size="24" font-weight="700" text-anchor="start" fill="#122d49">결과</text>
+<path d="M65 164 H1935" fill="none" stroke="#dbe4ed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="201" width="354" height="779" rx="25" fill="#f3f7fc" stroke="none" stroke-width="2"/>
+<text x="237" y="258" font-size="26" font-weight="700" text-anchor="middle" fill="#465f76">공통 처리</text>
+<rect x="86" y="296" width="302" height="109" rx="18" fill="#fff5df" stroke="#e8bc79" stroke-width="2"/>
+<text x="237" y="345.5" font-size="29" font-weight="700" text-anchor="middle" fill="#8c4909">사용자 요청</text>
+<text x="237" y="382.5" font-size="22" font-weight="400" text-anchor="middle" fill="#465f76">자연어로 업무 입력</text>
+<path d="M237 406 V459" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="86" y="464" width="302" height="203" rx="20" fill="#122d49" stroke="none" stroke-width="2"/>
+<text x="237" y="518" font-size="34" font-weight="700" text-anchor="middle" fill="#ffffff">Orchestrator</text>
+<text x="237" y="566" font-size="24" font-weight="400" text-anchor="middle" fill="#e0eefe">OpenAI로 업무 분류</text>
+<text x="237" y="607" font-size="24" font-weight="400" text-anchor="middle" fill="#e0eefe">서버가 실행 순서와</text>
+<text x="237" y="642" font-size="24" font-weight="400" text-anchor="middle" fill="#e0eefe">선행 조건 검증</text>
+<path d="M146 669 V782" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="173" y="735" font-size="21" font-weight="700" text-anchor="start" fill="#465f76">요청이 모호할 때</text>
+<rect x="86" y="787" width="302" height="121" rx="18" fill="#fff5df" stroke="#e8bc79" stroke-width="2"/>
+<text x="237" y="842.5" font-size="28" font-weight="700" text-anchor="middle" fill="#8c4909">추가 질문</text>
+<text x="237" y="879.5" font-size="21" font-weight="400" text-anchor="middle" fill="#465f76">사용자가 업무를 구체화</text>
+<path d="M346 786 V670" fill="none" stroke="#ba711b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#back)" stroke-dasharray="8 7"/>
+<text x="237" y="955" font-size="22" font-weight="400" text-anchor="middle" fill="#465f76">답변을 받아 다시 분류</text>
+<path d="M390 565 H456" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M456 331 V796" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="456" cy="331" r="6" fill="#546f87"/>
+<path d="M456 331 H518" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<circle cx="456" cy="565" r="6" fill="#546f87"/>
+<path d="M456 565 H518" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<circle cx="456" cy="796" r="6" fill="#546f87"/>
+<path d="M456 796 H518" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="524" y="199" width="52" height="40" rx="10" fill="#122d49" stroke="none" stroke-width="2"/>
+<text x="550" y="228" font-size="23" font-weight="700" text-anchor="middle" fill="#fff">01</text>
+<text x="595" y="228" font-size="29" font-weight="700" text-anchor="start" fill="#122d49">규정 질문</text>
+<rect x="524" y="432" width="52" height="40" rx="10" fill="#122d49" stroke="none" stroke-width="2"/>
+<text x="550" y="461" font-size="23" font-weight="700" text-anchor="middle" fill="#fff">02</text>
+<text x="595" y="461" font-size="29" font-weight="700" text-anchor="start" fill="#122d49">메일 조회</text>
+<rect x="524" y="664" width="52" height="40" rx="10" fill="#122d49" stroke="none" stroke-width="2"/>
+<text x="550" y="693" font-size="23" font-weight="700" text-anchor="middle" fill="#fff">03</text>
+<text x="595" y="693" font-size="29" font-weight="700" text-anchor="start" fill="#122d49">연차 신청서 작성과 메일 발송</text>
+<path d="M524 416 H1935" fill="none" stroke="#e0e7ed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M524 649 H1935" fill="none" stroke="#e0e7ed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="524" y="272" width="388" height="118" rx="18" fill="#eef5ff" stroke="#b0cdf3" stroke-width="2"/>
+<text x="718" y="326" font-size="29" font-weight="700" text-anchor="middle" fill="#1752ad">관련 조항 찾기</text>
+<text x="718" y="363" font-size="22" font-weight="400" text-anchor="middle" fill="#465f76">PolicyAgent</text>
+<rect x="1006" y="272" width="423" height="118" rx="18" fill="#f4f7fa" stroke="#cad7e2" stroke-width="2"/>
+<text x="1217.5" y="326" font-size="29" font-weight="700" text-anchor="middle" fill="#122d49">규정 원문과 대조</text>
+<text x="1217.5" y="363" font-size="22" font-weight="400" text-anchor="middle" fill="#465f76">시연용 연차 규정</text>
+<rect x="1523" y="272" width="413" height="118" rx="18" fill="#e5f6ef" stroke="#84c7b5" stroke-width="2"/>
+<text x="1729.5" y="326" font-size="29" font-weight="700" text-anchor="middle" fill="#006b59">근거와 함께 답변</text>
+<text x="1729.5" y="363" font-size="22" font-weight="400" text-anchor="middle" fill="#465f76">제1조와 필수 항목 6개</text>
+<path d="M915 331 H1000" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1432 331 H1517" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="524" y="506" width="388" height="118" rx="18" fill="#eef5ff" stroke="#b0cdf3" stroke-width="2"/>
+<text x="718" y="560" font-size="29" font-weight="700" text-anchor="middle" fill="#1752ad">검색 조건 해석</text>
+<text x="718" y="597" font-size="22" font-weight="400" text-anchor="middle" fill="#465f76">MailSearchAgent</text>
+<rect x="1006" y="506" width="423" height="118" rx="18" fill="#f4f7fa" stroke="#cad7e2" stroke-width="2"/>
+<text x="1217.5" y="560" font-size="29" font-weight="700" text-anchor="middle" fill="#122d49">Gmail 수신함 검색</text>
+<text x="1217.5" y="597" font-size="22" font-weight="400" text-anchor="middle" fill="#465f76">조건에 맞는 최신 10건까지</text>
+<rect x="1523" y="506" width="413" height="118" rx="18" fill="#e5f6ef" stroke="#84c7b5" stroke-width="2"/>
+<text x="1729.5" y="560" font-size="29" font-weight="700" text-anchor="middle" fill="#006b59">선택한 메일 열기</text>
+<text x="1729.5" y="597" font-size="22" font-weight="400" text-anchor="middle" fill="#465f76">Gmail에서 본문 조회</text>
+<path d="M915 565 H1000" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1432 565 H1517" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="524" y="736" width="225" height="120" rx="18" fill="#eef5ff" stroke="#b0cdf3" stroke-width="2"/>
+<text x="636.5" y="791" font-size="27" font-weight="700" text-anchor="middle" fill="#1752ad">규정 확인</text>
+<text x="636.5" y="828" font-size="21" font-weight="400" text-anchor="middle" fill="#465f76">PolicyAgent</text>
+<rect x="797" y="736" width="267" height="120" rx="18" fill="#eef5ff" stroke="#b0cdf3" stroke-width="2"/>
+<text x="930.5" y="791" font-size="27" font-weight="700" text-anchor="middle" fill="#1752ad">신청서 작성</text>
+<text x="930.5" y="828" font-size="21" font-weight="400" text-anchor="middle" fill="#465f76">ReportAgent</text>
+<rect x="1112" y="736" width="237" height="120" rx="18" fill="#eef5ff" stroke="#b0cdf3" stroke-width="2"/>
+<text x="1230.5" y="791" font-size="26" font-weight="700" text-anchor="middle" fill="#1752ad">메일 초안 작성</text>
+<text x="1230.5" y="828" font-size="21" font-weight="400" text-anchor="middle" fill="#465f76">MailAgent</text>
+<rect x="1397" y="736" width="230" height="120" rx="18" fill="#fff5df" stroke="#e8bc79" stroke-width="2"/>
+<text x="1512" y="791" font-size="27" font-weight="700" text-anchor="middle" fill="#8c4909">사용자 검토</text>
+<text x="1512" y="828" font-size="21" font-weight="400" text-anchor="middle" fill="#465f76">수신자·문안·첨부</text>
+<rect x="1720" y="736" width="216" height="120" rx="18" fill="#e5f6ef" stroke="#84c7b5" stroke-width="2"/>
+<text x="1828" y="791" font-size="27" font-weight="700" text-anchor="middle" fill="#006b59">Gmail 발송</text>
+<text x="1828" y="828" font-size="21" font-weight="400" text-anchor="middle" fill="#465f76">처리 결과 확인</text>
+<path d="M752 796 H791" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1067 796 H1106" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1352 796 H1391" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1630 796 H1714" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1673" y="778" font-size="22" font-weight="700" text-anchor="middle" fill="#006b59">승인</text>
+<text x="636" y="898" font-size="22" font-weight="400" text-anchor="middle" fill="#465f76">제1·2조 확인</text>
+<text x="1247" y="898" font-size="22" font-weight="400" text-anchor="middle" fill="#465f76">HTML 한 개 첨부</text>
+<path d="M829 859 V922" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1032 924 V859" fill="none" stroke="#ba711b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#back)" stroke-dasharray="8 7"/>
+<rect x="760" y="928" width="340" height="51" rx="12" fill="#fff5df" stroke="#e8bc79" stroke-width="2"/>
+<text x="930" y="962" font-size="23" font-weight="700" text-anchor="middle" fill="#8c4909">사유 누락 → “개인 일정”</text>
+<text x="930" y="887" font-size="20" font-weight="400" text-anchor="middle" fill="#465f76">6개 항목 확인 후</text>
+<text x="930" y="915" font-size="20" font-weight="400" text-anchor="middle" fill="#465f76">HTML 저장</text>
+<path d="M1462 858 V958 H1134 V860" fill="none" stroke="#ba711b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#back)" stroke-dasharray="8 7"/>
+<rect x="1217" y="936" width="132" height="40" rx="6" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="1283" y="965" font-size="22" font-weight="700" text-anchor="middle" fill="#8c4909">초안 수정</text>
+<path d="M1579 859 V933 H1668" fill="none" stroke="#546f87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="1628" y="912" font-size="22" font-weight="700" text-anchor="middle" fill="#465f76">취소</text>
+<rect x="1675" y="905" width="261" height="57" rx="12" fill="#f4f7fa" stroke="#cad7e2" stroke-width="2"/>
+<text x="1806" y="943" font-size="24" font-weight="700" text-anchor="middle" fill="#122d49">발송 없이 종료</text>
+<rect x="60" y="1016" width="1876" height="79" rx="15" fill="#122d49" stroke="none" stroke-width="2"/>
+<text x="92" y="1066" font-size="26" font-weight="700" text-anchor="start" fill="#f8fbff">WorkflowService</text>
+<text x="372" y="1066" font-size="22" font-weight="400" text-anchor="start" fill="#ecf6ff">SQLite에 요청 상태를 저장합니다. 답변이 오면 멈춘 단계부터 이어가고, 발송 결과가 불확실하면 재발송 없이 기존 기록을 확인합니다.</text>
+</g></svg>

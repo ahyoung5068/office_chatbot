@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><g font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif">
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#f2f6fa"/>
+<rect x="0" y="0" width="1600" height="165" rx="0" fill="#132E47"/>
+<text x="62" y="54" font-size="25" fill="#7be0d1" font-weight="700" text-anchor="start">오피스챗봇     /     STEP 8-1 ~ 8-3</text>
+<text x="60" y="126" font-size="53" fill="#fff" font-weight="700" text-anchor="start">LangGraph로 팀원 연차 조회하기</text>
+<text x="1538" y="67" font-size="29" fill="#ffffff" font-weight="700" text-anchor="end">Google Calendar 등록 없이 실습</text>
+<text x="1538" y="119" font-size="25" fill="#d1e3f3" font-weight="400" text-anchor="end">AI개발팀 가상 팀원 5명   ·   신청자 홍길동</text>
+<rect x="60" y="200" width="327" height="113" rx="17" fill="#dfebf8"/>
+<text x="223" y="249" font-size="30" fill="#132E47" font-weight="700" text-anchor="middle">1   업무 분류</text>
+<text x="223" y="290" font-size="23" fill="#4A6077" font-weight="400" text-anchor="middle">Orchestrator</text>
+<text x="415" y="267" font-size="38" fill="#4A6077" font-weight="700" text-anchor="middle">→</text>
+<rect x="444" y="200" width="327" height="113" rx="17" fill="#dfebf8"/>
+<text x="607" y="249" font-size="30" fill="#132E47" font-weight="700" text-anchor="middle">2   규정 확인</text>
+<text x="607" y="290" font-size="23" fill="#4A6077" font-weight="400" text-anchor="middle">Policy Agent</text>
+<text x="799" y="267" font-size="38" fill="#4A6077" font-weight="700" text-anchor="middle">→</text>
+<rect x="828" y="200" width="327" height="113" rx="17" fill="#dfebf8"/>
+<text x="991" y="249" font-size="30" fill="#132E47" font-weight="700" text-anchor="middle">3   신청 정보 추출</text>
+<text x="991" y="290" font-size="23" fill="#4A6077" font-weight="400" text-anchor="middle">Report Agent</text>
+<text x="1183" y="267" font-size="38" fill="#4A6077" font-weight="700" text-anchor="middle">→</text>
+<rect x="1212" y="200" width="327" height="113" rx="17" fill="#086753"/>
+<text x="1375" y="249" font-size="30" fill="white" font-weight="700" text-anchor="middle">4   팀원 일정 조회</text>
+<text x="1375" y="290" font-size="23" fill="#daf6f0" font-weight="400" text-anchor="middle">Calendar Agent</text>
+<rect x="60" y="345" width="1480" height="501" rx="22" fill="white"/>
+<text x="99" y="401" font-size="32" fill="#162F48" font-weight="700" text-anchor="start">2026년 12월 21일 ~ 24일</text>
+<text x="1500" y="400" font-size="24" fill="#4A6077" font-weight="400" text-anchor="end">신청자를 뺀 기존 연차 인원만 집계</text>
+<rect x="94" y="425" width="1412" height="53" rx="8" fill="#eaf0f6"/>
+<text x="132" y="461" font-size="25" fill="#132E47" font-weight="700" text-anchor="start">팀원</text>
+<text x="560" y="461" font-size="25" fill="#132E47" font-weight="700" text-anchor="middle">21일 (월)</text>
+<text x="829" y="461" font-size="25" fill="#132E47" font-weight="700" text-anchor="middle">22일 (화)</text>
+<text x="1098" y="461" font-size="25" fill="#132E47" font-weight="700" text-anchor="middle">23일 (수)</text>
+<text x="1367" y="461" font-size="25" fill="#132E47" font-weight="700" text-anchor="middle">24일 (목)</text>
+<text x="132" y="518" font-size="25" fill="#132E47" font-weight="700" text-anchor="start">김철수   팀장</text>
+<text x="560" y="518" font-size="25" fill="#4A6077" font-weight="400" text-anchor="middle">근무</text>
+<text x="829" y="518" font-size="25" fill="#4A6077" font-weight="400" text-anchor="middle">근무</text>
+<text x="1098" y="518" font-size="25" fill="#4A6077" font-weight="400" text-anchor="middle">근무</text>
+<text x="1367" y="518" font-size="25" fill="#4A6077" font-weight="400" text-anchor="middle">근무</text>
+<rect x="94" y="536" width="1412" height="54" rx="0" fill="#f5f8fb"/>
+<text x="132" y="572" font-size="25" fill="#132E47" font-weight="700" text-anchor="start">홍길동   과장</text>
+<rect x="489" y="542" width="142" height="43" rx="9" fill="#e2edff"/>
+<text x="560" y="572" font-size="25" fill="#174c9a" font-weight="700" text-anchor="middle">신청자</text>
+<rect x="758" y="542" width="142" height="43" rx="9" fill="#e2edff"/>
+<text x="829" y="572" font-size="25" fill="#174c9a" font-weight="700" text-anchor="middle">신청자</text>
+<rect x="1027" y="542" width="142" height="43" rx="9" fill="#e2edff"/>
+<text x="1098" y="572" font-size="25" fill="#174c9a" font-weight="700" text-anchor="middle">신청자</text>
+<rect x="1296" y="542" width="142" height="43" rx="9" fill="#e2edff"/>
+<text x="1367" y="572" font-size="25" fill="#174c9a" font-weight="700" text-anchor="middle">신청자</text>
+<text x="132" y="626" font-size="25" fill="#132E47" font-weight="700" text-anchor="start">이영희   대리</text>
+<rect x="489" y="596" width="142" height="43" rx="9" fill="#ffebcf"/>
+<text x="560" y="626" font-size="25" fill="#8f4000" font-weight="700" text-anchor="middle">연차</text>
+<rect x="758" y="596" width="142" height="43" rx="9" fill="#ffebcf"/>
+<text x="829" y="626" font-size="25" fill="#8f4000" font-weight="700" text-anchor="middle">연차</text>
+<text x="1098" y="626" font-size="25" fill="#4A6077" font-weight="400" text-anchor="middle">근무</text>
+<text x="1367" y="626" font-size="25" fill="#4A6077" font-weight="400" text-anchor="middle">근무</text>
+<rect x="94" y="644" width="1412" height="54" rx="0" fill="#f5f8fb"/>
+<text x="132" y="680" font-size="25" fill="#132E47" font-weight="700" text-anchor="start">박민수   대리</text>
+<rect x="489" y="650" width="142" height="43" rx="9" fill="#ffebcf"/>
+<text x="560" y="680" font-size="25" fill="#8f4000" font-weight="700" text-anchor="middle">연차</text>
+<text x="829" y="680" font-size="25" fill="#4A6077" font-weight="400" text-anchor="middle">근무</text>
+<text x="1098" y="680" font-size="25" fill="#4A6077" font-weight="400" text-anchor="middle">근무</text>
+<text x="1367" y="680" font-size="25" fill="#4A6077" font-weight="400" text-anchor="middle">근무</text>
+<text x="132" y="734" font-size="25" fill="#132E47" font-weight="700" text-anchor="start">최지우   사원</text>
+<text x="560" y="734" font-size="25" fill="#4A6077" font-weight="400" text-anchor="middle">근무</text>
+<text x="829" y="734" font-size="25" fill="#4A6077" font-weight="400" text-anchor="middle">근무</text>
+<rect x="1027" y="704" width="142" height="43" rx="9" fill="#ffebcf"/>
+<text x="1098" y="734" font-size="25" fill="#8f4000" font-weight="700" text-anchor="middle">연차</text>
+<text x="1367" y="734" font-size="25" fill="#4A6077" font-weight="400" text-anchor="middle">근무</text>
+<rect x="94" y="757" width="1412" height="62" rx="10" fill="#132E47"/>
+<text x="132" y="798" font-size="26" fill="#fff" font-weight="700" text-anchor="start">기존 연차 인원</text>
+<text x="560" y="798" font-size="28" fill="#fff" font-weight="700" text-anchor="middle">2명</text>
+<text x="829" y="798" font-size="28" fill="#fff" font-weight="700" text-anchor="middle">1명</text>
+<text x="1098" y="798" font-size="28" fill="#fff" font-weight="700" text-anchor="middle">1명</text>
+<text x="1367" y="798" font-size="28" fill="#fff" font-weight="700" text-anchor="middle">0명</text>
+<rect x="60" y="871" width="1480" height="102" rx="16" fill="#dcefe9"/>
+<text x="94" y="914" font-size="25" fill="#086753" font-weight="700" text-anchor="start">이번 수업</text>
+<text x="257" y="914" font-size="25" fill="#132E47" font-weight="400" text-anchor="start">JSON으로 일정 조회까지 진행합니다. 신청 가능 여부는 STEP 8-4에서 판단합니다.</text>
+<text x="94" y="953" font-size="25" fill="#086753" font-weight="700" text-anchor="start">실제 팀 실습</text>
+<text x="257" y="953" font-size="25" fill="#132E47" font-weight="400" text-anchor="start">팀원 동의를 받은 뒤 수업 전용 공유 캘린더에 가명과 가상 일정만 등록하세요.</text>
+</g></svg>

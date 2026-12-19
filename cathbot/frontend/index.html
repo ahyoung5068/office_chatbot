@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>오피스챗봇</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/main.js"></script>
+</head>
+<body>
+  <main class="workspace">
+    <header class="header">
+      <div><p class="eyebrow">OFFICE ASSISTANT</p><h1>오피스챗봇</h1><p class="subtitle">규정을 찾고, 문서를 만들고, 메일로 연결하는 업무 도우미</p></div>
+      <div class="connection"><span id="connection-status" role="status">서버 확인 중</span><button id="check-connection" class="secondary" type="button">연결 확인</button></div>
+    </header>
+    <section class="intro" aria-labelledby="intro-title">
+      <div><span class="stage">수업 시연용</span><h2 id="intro-title">어떤 업무를 도와드릴까요?</h2><p>연차신청서와 시연용 규정으로 시작해 보세요. 메일은 최종 확인 후에만 발송합니다.</p></div>
+      <div class="capabilities">
+        <button class="example" type="button" data-example="시연팀 홍길동이고 2026년 12월 21일부터 22일까지 2일 연차신청서를 작성해줘."><strong>보고서 작성</strong><span>연차신청서 예문을 넣고 빠진 사유를 보완합니다.</span></button>
+        <button class="example" type="button" data-example="연차 신청 규정을 알려줘"><strong>규정 검색</strong><span>답변의 근거 문서와 조항을 확인합니다.</span></button>
+        <button id="mail-search-example" class="example" type="button" data-example="지난주에 홍길동에게 받은 연차 관련 메일을 찾아줘"><strong>메일 조회</strong><span>발신자와 기간, 검색어로 메일을 찾고 본문을 읽습니다.</span></button>
+      </div>
+      <section class="team-demo" aria-label="가상 팀원 연차 신청">
+        <strong>연차 신청 실습 · AI개발팀</strong>
+        <span>가상 팀원 5명 중 매일 3명 이상 근무</span>
+        <div id="calendar-setup" hidden>
+          <span id="calendar-status" role="status"></span>
+          <button id="connect-calendar" class="secondary" type="button">Google 캘린더 연결</button>
+          <small>연결 시 Google 창에서 Gmail과 같은 계정을 선택하세요. 연결만으로는 메일을 보내거나 일정을 만들지 않습니다.</small>
+        </div>
+        <div>
+          <button class="secondary" type="button" data-example="AI개발팀 홍길동입니다. 2026년 12월 21일부터 22일까지 2일 연차를 신청해줘. 사유는 개인 일정.">12월 21~22일 신청</button>
+          <button class="secondary" type="button" data-example="AI개발팀 홍길동입니다. 2026년 12월 23일부터 24일까지 2일 연차를 신청해줘. 사유는 개인 일정.">12월 23~24일 신청</button>
+        </div>
+      </section>
+      <button class="secondary demo" data-example="연차 규정을 확인해서 연차신청서를 작성하고 담당자에게 메일로 보내줘. AI개발팀 홍길동이고, 2026년 12월 23일부터 24일까지 2일이야. 메일 제목에 [연차시연-01]을 넣어줘.">연차 규정 확인부터 메일 작성까지 예문 넣기</button>
+    </section>
+    <section class="conversation" aria-labelledby="conversation-title">
+      <div class="conversation-heading"><h2 id="conversation-title">업무 대화</h2><button id="new-request" type="button" class="secondary">새 요청</button></div>
+      <div id="messages" class="messages" aria-live="polite" aria-relevant="additions text"></div>
+      <section id="result" aria-live="polite" hidden></section>
+      <form id="request-form" class="composer">
+        <label for="template">보고서 양식 <span class="optional">선택 사항</span></label>
+        <select id="template" name="template" disabled><option value="">서버 연결 후 양식을 선택할 수 있습니다</option></select>
+        <label for="request-text">요청 내용</label>
+        <textarea id="request-text" name="request" rows="3" required placeholder="예: 연차 규정을 확인해서 신청서를 작성하고 담당자에게 메일로 보내줘"></textarea>
+        <div class="composer-footer"><p>AI 사용 시 입력이 OpenAI에 전달될 수 있습니다. 시연용 정보만 입력하세요.</p><button id="submit-request" type="submit">요청 보내기</button></div>
+      </form>
+    </section>
+    <footer>시연용 규정과 신청서를 사용합니다. 완료된 요청의 챗봇 자료는 30일 후 정리합니다.</footer>
+  </main>
+</body>
+</html>

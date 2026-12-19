@@ -1,0 +1,7 @@
+# Versions remain unpinned until the instructor environment is verified.
+fastapi
+uvicorn
+pydantic
+python-dotenv
+openai
+langgraph
