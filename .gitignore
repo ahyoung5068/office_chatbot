@@ -22,3 +22,10 @@ token.json
 /발표자료/*
 !/발표자료/오피스챗봇_설치실행_가이드.pdf
 !/발표자료/오피스챗봇_설치실행_가이드.docx
+
+# Public repository: presentation and private authentication files
+!/발표자료/2팀_OfficeChatbot_v1.pptx
+auth.json
+*.p12
+*.pfx
+secrets.*
